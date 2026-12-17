@@ -24,7 +24,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mmcdole/gofeed"
+	"github.com/mmcdole/gofeed/v2"
 	"go.yaml.in/yaml/v4"
 )
 

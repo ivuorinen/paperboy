@@ -16,7 +16,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mmcdole/gofeed"
+	"github.com/mmcdole/gofeed/v2"
 )
 
 // stringCase is one case for a func(string) string. Three of the helpers under
